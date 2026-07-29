@@ -1,0 +1,2 @@
+# Novaai
+Yapay zeka
